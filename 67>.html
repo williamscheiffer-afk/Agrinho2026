@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agro Forte, Futuro Sustentável</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background:#f4fff4;
+    color:#333;
+    line-height:1.6;
+}
+
+/* Cabeçalho */
+header{
+    background: linear-gradient(rgba(0,100,0,0.6), rgba(0,100,0,0.6)),
+    url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1600&q=80');
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:130px 20px;
+}
+
+header h1{
+    font-family: Impact, sans-serif;
+    font-size:4rem;
+    letter-spacing:3px;
+}
+
+header p{
+    font-size:1.4rem;
+    margin-top:15px;
+}
+
+/* Menu */
+nav{
+    background:#1b5e20;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+    flex-wrap:wrap;
+}
+
+nav ul li a{
+    color:white;
+    display:block;
+    padding:18px 25px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    background:#2e7d32;
+}
+
+/* Seções */
+section{
+    padding:80px 10%;
+}
+
+section h2{
+    font-family: Impact, sans-serif;
+    color:#1b5e20;
+    text-align:center;
+    font-size:3rem;
+    margin-bottom:30px;
+}
+
+/* Cards */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card h3{
+    font-family:Impact,sans-serif;
+    color:#2e7d32;
+    margin-bottom:10px;
+}
+
+/* Quiz */
+.quiz-container{
+    max-width:800px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+button{
+    background:#2e7d32;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#1b5e20;
+}
+
+#resultado{
+    margin-top:20px;
+    font-weight:bold;
+    text-align:center;
+}
+
+/* Rodapé */
+footer{
+    background:#1b5e20;
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+    margin-top:50px;
+}
+
+footer a{
+    color:#a5d6a7;
+    text-decoration:none;
+}
+
+/* Sidebar */
+.sidebar{
+    position:fixed;
+    top:150px;
+    right:0;
+    width:260px;
+    background:#145a18;
+    color:white;
+    padding:20px;
+    border-radius:12px 0 0 12px;
+    box-shadow:-3px 3px 15px rgba(0,0,0,0.3);
+}
+
+.sidebar h3{
+    margin-bottom:10px;
+    color:#a5d6a7;
+}
+
+.sidebar a{
+    color:#c8e6c9;
+    text-decoration:none;
+}
+
+.sidebar a:hover{
+    color:white;
+}
+
+@media(max-width:1024px){
+    .sidebar{
+        display:none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>AGRO FORTE</h1>
+    <p>Futuro Sustentável 🌱</p>
+</header>
+
+<nav>
+<ul>
+<li><a href="#producao">Produção</a></li>
+<li><a href="#sustentabilidade">Sustentabilidade</a></li>
+<li><a href="#tecnologia">Tecnologia</a></li>
+<li><a href="#quiz">Quiz</a></li>
+</ul>
+</nav>
+
+<section id="producao">
+<h2>Produção</h2>
+<div class="cards">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=800&q=80">
+<div class="card-content">
+<h3>Agricultura</h3>
+<p>Produção de grãos e alimentos que abastecem o Brasil e o mundo.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&w=800&q=80">
+<div class="card-content">
+<h3>Pecuária</h3>
+<p>Produção de carne, leite e derivados com eficiência e responsabilidade.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="sustentabilidade">
+<h2>Sustentabilidade</h2>
+<div class="cards">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=800&q=80">
+<div class="card-content">
+<h3>Preservação Ambiental</h3>
+<p>Proteção de rios e florestas para garantir o equilíbrio ecológico.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=800&q=80">
+<div class="card-content">
+<h3>Agricultura Orgânica</h3>
+<p>Redução de produtos químicos e cuidado com o solo.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="tecnologia">
+<h2>Tecnologia</h2>
+<div class="cards">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=80">
+<div class="card-content">
+<h3>Drones</h3>
+<p>Monitoramento inteligente das lavouras.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=800&q=80">
+<div class="card-content">
+<h3>Gestão Digital</h3>
+<p>Uso de dados para melhorar a produtividade.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="quiz">
+<h2>Quiz Agro Sustentável</h2>
+<div class="quiz-container">
+
+<p>1. O que é agricultura sustentável?</p>
+<input type="radio" name="q1" value="certo"> Produzir preservando recursos naturais<br>
+<input type="radio" name="q1" value="errado"> Produzir sem preocupação ambiental<br><br>
+
+<p>2. Qual tecnologia ajuda no monitoramento?</p>
+<input type="radio" name="q2" value="certo"> Drones<br>
+<input type="radio" name="q2" value="errado"> Máquina de escrever<br><br>
+
+<button onclick="corrigirQuiz()">Ver Resultado</button>
+<div id="resultado"></div>
+
+</div>
+</section>
+
+<footer>
+<p><strong>Agro Forte, Futuro Sustentável</strong></p>
+<p>Produção e preservação caminhando juntas.</p>
+<p>Email de contato: 
+<a href="mailto:william.scheiffer@escola.pr.gov.br">
+william.scheiffer@escola.pr.gov.br
+</a></p>
+<p>© 2026 - Projeto Educacional</p>
+</footer>
+
+<aside class="sidebar">
+<h3>Contato</h3>
+<p>
+<a href="mailto:william.scheiffer@escola.pr.gov.br">
+william.scheiffer@escola.pr.gov.br
+</a>
+</p>
+
+<h3>Navegação</h3>
+<a href="#producao">Produção</a><br>
+<a href="#sustentabilidade">Sustentabilidade</a><br>
+<a href="#tecnologia">Tecnologia</a><br>
+<a href="#quiz">Quiz</a>
+</aside>
+
+<script>
+function corrigirQuiz(){
+let pontos=0;
+const q1=document.querySelector('input[name="q1"]:checked');
+const q2=document.querySelector('input[name="q2"]:checked');
+
+if(!q1||!q2){
+document.getElementById("resultado").innerHTML="Responda todas!";
+return;
+}
+
+if(q1.value==="certo") pontos++;
+if(q2.value==="certo") pontos++;
+
+document.getElementById("resultado").innerHTML=
+"Você acertou "+pontos+"/2 perguntas!";
+}
+</script>
+
+</body>
+</html>
